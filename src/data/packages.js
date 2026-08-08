@@ -1,0 +1,58 @@
+export const packages = [
+  {
+    id: "bali-escape",
+    name: "Bali Escape",
+    duration: "5 Days / 4 Nights",
+    hotel: "4-star beachfront resort, Seminyak",
+    activities: ["Ubud rice terrace tour", "Uluwatu sunset temple visit", "Private snorkeling trip", "Balinese spa evening"],
+    price: "₹42,999",
+    originalPrice: "₹52,999",
+    rating: 4.8,
+    reviews: 312,
+    image:
+      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=1200&auto=format&fit=crop",
+    alt: "Beachfront resort pool overlooking the ocean in Bali",
+  },
+  {
+    id: "dubai-explorer",
+    name: "Dubai Explorer",
+    duration: "4 Days / 3 Nights",
+    hotel: "5-star hotel, Downtown Dubai",
+    activities: ["Burj Khalifa 'At the Top' entry", "Desert safari with BBQ dinner", "Dubai Marina yacht cruise", "Gold & Spice Souk walk"],
+    price: "₹38,499",
+    originalPrice: "₹46,999",
+    rating: 4.9,
+    reviews: 458,
+    image:
+      "https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1200&auto=format&fit=crop",
+    alt: "Dubai Marina skyline at night",
+  },
+  {
+    id: "european-dream",
+    name: "European Dream",
+    duration: "8 Days / 7 Nights",
+    hotel: "Boutique 4-star hotels, Paris · Zurich · Rome",
+    activities: ["Seine river dinner cruise", "Swiss Alps glacier train", "Colosseum skip-the-line tour", "Trevi Fountain evening walk"],
+    price: "₹1,24,999",
+    originalPrice: "₹1,48,000",
+    rating: 4.7,
+    reviews: 201,
+    image:
+      "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?q=80&w=1200&auto=format&fit=crop",
+    alt: "European old town street with historic architecture",
+  },
+  {
+    id: "maldives-luxury",
+    name: "Maldives Luxury",
+    duration: "4 Days / 3 Nights",
+    hotel: "Overwater villa resort, North Malé Atoll",
+    activities: ["Private sandbank dinner", "Coral reef snorkeling", "Sunset dolphin cruise", "In-villa couples spa"],
+    price: "₹89,999",
+    originalPrice: "₹1,05,000",
+    rating: 4.9,
+    reviews: 176,
+    image:
+      "https://images.unsplash.com/photo-1439066615861-d1af74d74000?q=80&w=1200&auto=format&fit=crop",
+    alt: "Overwater villa with private deck in the Maldives",
+  },
+]
